@@ -1,0 +1,6 @@
+Date,TransactionType,Amount,Category
+2025-01-05,Transfer,250000,Utilities
+2025-01-07,Top-Up,100000,Entertainment
+2025-01-10,QR Payment,75000,Food
+2025-01-12,Pay Bills,300000,Electricity
+2025-01-15,Savings Deposit,500000,Savings

@@ -1,0 +1,97 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+body{
+    font-family: "Poppins", sans-serif;
+}
+header {
+    padding: 8px;
+    margin: 0 16px;
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+}
+header div {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 16px;
+}
+nav ul {
+    display: flex;
+    flex-direction: row;
+    gap: 16px;
+    justify-content: space-end;
+}
+nav ul li {
+    list-style: none;
+}
+a {
+    text-decoration: none;
+    color: green;
+}
+header img {
+    width: 100px;
+    height: 50px;
+}
+#hero-section {
+    height: 600px;
+    display: flex;
+    margin: 0 32px;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-evenly;
+}
+#card-section, #chart-section {
+    margin: 0 32px;
+    margin-top: 16px;
+}
+.btn-hero {
+    background-color: chartreuse;
+    padding: 8px 16px;
+    color: black;
+    border-radius: 10px;
+    box-shadow: 1px 0 16px grey;
+}
+.btn-hero:hover {
+    background-color: rgba(245, 78, 0, 0.664);
+}
+.container-card {
+    display: flex;
+    flex-direction: row;
+    gap: 32px;
+    align-items: center;
+}
+.card {
+    border: 1px solid black;
+    width: 200px;
+    border-radius: 10px;
+    padding: 16px;
+}
+.card p {
+    margin: 0;
+}
+.card .title {
+    font-weight: 800;
+}
+.card .description {
+    margin-top: 8px;
+    color: black;
+}
+footer {
+    height: 80px;
+    background-color: chartreuse;
+    color: black;
+    text-align: center;
+    margin-top: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+footer p {
+    margin: 0;
+}

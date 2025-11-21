@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Finara</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div>
+            <img src="Asset/logo.png" alt="Finara Logo">
+        </div>
+        <nav>
+            <ul>
+            <li>Home</li>
+            <li>Recommedation</li>
+            <li>Article</li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="hero-section">
+            <div>
+                <h2>Simplify your spending, amplify your goals.</h2>
+                <h3>Track your spending, save smarter, and bank with confidence</h3>
+            </div>
+            <div>
+                <div class="btn-hero">
+                    Get Started
+                </div>
+            </div>
+        </section>
+
+        <section id="card-section">
+            <h2>What Finara Offer</h2>
+            <div class="container-card">
+                <div class="card">
+                    <p class="title">Instant Transfer</p>
+                    <p class="description">Send money anytime, anywhere, fast and fee-free.</p>
+                </div>
+                <div class="card">
+                    <p class="title">QR Payment</p>
+                    <p class="description">Pay at your favorite stores with a single scan.</p>
+                </div>
+                <div class="card">
+                    <p class="title">Smart Savings</p>
+                    <p class="description">Set goals and track your progress effortlessly.</p>
+                </div>
+                <div class="card">
+                <p class="title">Financial Insight</p>
+                <p class="description">Understand your spending and discover ways to save smarter.</p>
+                </div>
+            </div>
+        </section>
+        
+        <section id="chart-section">
+            <h2>Monthly Transaction Overview</h2>
+            <div>
+                <canvas id="myChart" width="400" height="200"></canvas>
+            </div>
+        </section>
+        
+    </main>
+    
+    <footer>
+        <p>© 2025 Finara. Empowering your financial journey with trust and simplicity.</p>
+    </footer>
+
+    <!-- Load Chart.js and PapaParse from CDN -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/3.9.1/chart.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/PapaParse/5.3.2/papaparse.min.js"></script>
+    
+    <!-- Load your custom script AFTER the libraries -->
+    <script src="script.js"></script>
+</body>
+</html>
